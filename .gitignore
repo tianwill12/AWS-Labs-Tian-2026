@@ -1,0 +1,9 @@
+*.pem
+*.ppk
+.env
+credentials*
+*.csv
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
